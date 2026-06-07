@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.venv/
+venv/
+env/
+.idea/
+.env
+.DS_Store
+Thumbs.db
+*.log
+pgdata/
+*.db
+*.sqlite
+*.sqlite3
